@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Novikov Conjecture on homot
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/novikov-conjecture-on-homotopy-invariance-of-higher-sign/#step-pm-053-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/novikov-conjecture-on-homotopy-invariance-of-higher-sign/pm-053-formalize|Formalize Novikov Conjecture on homotopy invariance of higher signatures in Lean 4]]
+
+### Unlocks
+
+- [[programs/novikov-conjecture-on-homotopy-invariance-of-higher-sign/frt_f9f6e1f317d4|Push the frontier: Novikov Conjecture on homotopy invariance of higher signatures]]
 
 <!-- agihome:end -->
 

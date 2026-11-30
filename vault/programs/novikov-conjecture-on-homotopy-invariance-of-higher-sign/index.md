@@ -27,6 +27,8 @@ For every closed oriented smooth manifold M, every u in H^*(B pi_1(M); Q), and e
 
 - [[programs/novikov-conjecture-on-homotopy-invariance-of-higher-sign/pm-053-formalize|Formalize Novikov Conjecture on homotopy invariance of higher signatures in Lean 4]] `verified` · w20
 - [[programs/novikov-conjecture-on-homotopy-invariance-of-higher-sign/pm-053-frontier|Map barriers, subcases & attack frontier for Novikov Conjecture on homotopy invariance of higher signatures]] `verified` · w30
+- [[programs/novikov-conjecture-on-homotopy-invariance-of-higher-sign/frt_f9f6e1f317d4|Push the frontier: Novikov Conjecture on homotopy invariance of higher signatures]] `verified` · w60
+- [[programs/novikov-conjecture-on-homotopy-invariance-of-higher-sign/task_72db7d971933b515|Check higher-signature normalization on a product and finite torus cover]] `verified` · w10
 
 <!-- agihome:end -->
 
