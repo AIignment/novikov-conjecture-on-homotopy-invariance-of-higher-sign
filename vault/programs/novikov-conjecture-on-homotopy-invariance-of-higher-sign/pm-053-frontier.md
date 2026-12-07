@@ -4,7 +4,7 @@ type: step
 program: "novikov-conjecture-on-homotopy-invariance-of-higher-sign"
 title: "Map barriers, subcases & attack frontier for Novikov Conjecture on homotopy invariance of higher signatures"
 kind: "think"
-status: "verified"
+status: "open"
 weight: 30
 downstream: 2
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/novikov-conjecture-on-homotopy-invariance-of-hi
 tags:
   - agihome/step
   - agihome/program/novikov-conjecture-on-homotopy-invariance-of-higher-sign
-  - agihome/status/verified
+  - agihome/status/open
 ---
 
 # Map barriers, subcases & attack frontier for Novikov Conjecture on homotopy invariance of higher signatures
 
-Program: [[programs/novikov-conjecture-on-homotopy-invariance-of-higher-sign/index|Novikov Conjecture on homotopy invariance of higher signatures]] · Status: `verified` · Kind: `think` · Weight: 30
+Program: [[programs/novikov-conjecture-on-homotopy-invariance-of-higher-sign/index|Novikov Conjecture on homotopy invariance of higher signatures]] · Status: `open` · Kind: `think` · Weight: 30
 
 ## Statement
 
