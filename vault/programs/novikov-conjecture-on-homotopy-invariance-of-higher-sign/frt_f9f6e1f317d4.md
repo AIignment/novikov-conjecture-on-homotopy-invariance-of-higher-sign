@@ -6,7 +6,7 @@ title: "Push the frontier: Novikov Conjecture on homotopy invariance of higher s
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 1
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/novikov-conjecture-on-homotopy-invariance-of-higher-sign/#step-frt_f9f6e1f317d4"
@@ -34,6 +34,7 @@ For every closed oriented smooth manifold M, every u in H^*(B pi_1(M); Q), and e
 ### Unlocks
 
 - [[programs/novikov-conjecture-on-homotopy-invariance-of-higher-sign/task_72db7d971933b515|Check higher-signature normalization on a product and finite torus cover]]
+- [[programs/novikov-conjecture-on-homotopy-invariance-of-higher-sign/frt_d4efddf48ebe|Push the frontier: Novikov Conjecture on homotopy invariance of higher signatures]]
 
 <!-- agihome:end -->
 

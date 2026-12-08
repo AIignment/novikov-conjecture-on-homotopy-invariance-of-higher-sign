@@ -6,7 +6,7 @@ title: "Formalize Novikov Conjecture on homotopy invariance of higher signatures
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 3
+downstream: 5
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/novikov-conjecture-on-homotopy-invariance-of-higher-sign/#step-pm-053-formalize"
@@ -30,6 +30,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Novikov
 
 - [[programs/novikov-conjecture-on-homotopy-invariance-of-higher-sign/pm-053-frontier|Map barriers, subcases & attack frontier for Novikov Conjecture on homotopy invariance of higher signatures]]
 - [[programs/novikov-conjecture-on-homotopy-invariance-of-higher-sign/frt_f9f6e1f317d4|Push the frontier: Novikov Conjecture on homotopy invariance of higher signatures]]
+- [[programs/novikov-conjecture-on-homotopy-invariance-of-higher-sign/frt_d4efddf48ebe|Push the frontier: Novikov Conjecture on homotopy invariance of higher signatures]]
 
 <!-- agihome:end -->
 
